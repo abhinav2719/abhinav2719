@@ -20,15 +20,15 @@
 <a href="mailto:iishnav887@gmail.com">
   <img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e" />
 </a>
-<a href="https://github.com/abhinav-2719">
+<a href="https://github.com/abhinav2719">
   <img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=abhinav-2719&style=flat-square&color=8b5cf6&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/abhinav-2719?style=flat-square&color=7c3aed&labelColor=1a1a2e&label=Followers" />
-<img src="https://img.shields.io/github/stars/abhinav-2719?style=flat-square&color=6d28d9&labelColor=1a1a2e&label=Stars" />
+<img src="https://komarev.com/ghpvc/?username=abhinav2719&style=flat-square&color=8b5cf6&label=Profile+Views" />
+<img src="https://img.shields.io/github/followers/abhinav2719?style=flat-square&color=7c3aed&labelColor=1a1a2e&label=Followers" />
+<img src="https://img.shields.io/github/stars/abhinav2719?style=flat-square&color=6d28d9&labelColor=1a1a2e&label=Stars" />
 
 </div>
 
@@ -41,9 +41,9 @@
 <div align="center">
 
 ```yaml
-name: "Abhinav"
-education: "B.Tech, Information & Communication Technology — Dhirubhai Ambani University (2022 – 2026)"
-status: "Immediate Joiner"
+Name: "Abhinav"
+Education: "B.Tech, Information & Communication Technology — Dhirubhai Ambani University (2022 – 2026)"
+Status: "Immediate Joiner"
 ```
 
 </div>
@@ -292,7 +292,7 @@ open_to:
 <a href="https://linkedin.com/in/abhinav-ac18">
   <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e" />
 </a>
-<a href="https://github.com/abhinav-2719">
+<a href="https://github.com/abhinav2719">
   <img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e" />
 </a>
 
