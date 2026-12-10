@@ -55,6 +55,8 @@ B.Tech (ICT) graduate from Dhirubhai Ambani University with hands-on experience 
 <td width="50%" valign="top">
 
 **🎯 Areas of Interest**
+- Software Development & Engineering
+- Forward Deployed Engineering
 - Data Analytics & Data Science
 - AI / ML
 - Full Stack Development
@@ -66,8 +68,10 @@ B.Tech (ICT) graduate from Dhirubhai Ambani University with hands-on experience 
 
 **🚀 Open To**
 - Software Development Engineer (SDE)
-- Data Analytics & Data Science
-- AI / ML roles
+- Forward Deployed Software Engineer (FDSE)
+- Automation Engineer
+- Data Analyst & Data Scienctist
+- AI / ML Engineer
 - Status: Immediate Joiner
 
 </td>
